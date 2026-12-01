@@ -2,7 +2,7 @@
 workflows:
   bythex-android:
     name: Bythex Android Build
-    instance_type: mac_mini_m2
+    instance_type: linux_x2
     max_build_duration: 60
 
     environment:
